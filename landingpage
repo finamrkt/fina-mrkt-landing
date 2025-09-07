@@ -1,0 +1,23 @@
+"use client";
+import React from "react";
+import { motion } from "framer-motion";
+import { ArrowRight, Sparkles, BarChart3, Megaphone, Bot, Video, CheckCircle2, Mail, Phone, MapPin } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
+
+// --- CONFIG EDITEERBAAR ---
+const BRAND = {
+  name: "Fina Mrkt",
+  tagline: "Marketing die kliks omzet in klanten.",
+  ctaPrimary: "Vraag een voorstel aan",
+  ctaSecondary: "Bekijk portfolio",
+  email: "oi@finamrkt.com",
+  phone: "+32 4 99 000 000",
+  address: "Brussel, België",
+};
+
+// ... (todo o resto do código da landing page que já ajustámos em neerlandês)
+// Copia e cola aqui o conteúdo completo da `LandingPage` que fizemos antes
